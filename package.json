@@ -4,7 +4,7 @@
   "private": true,
   "description": "Carefree Cove Resort Reservation Management System (Vercel + TiDB Cloud)",
   "scripts": {
-    "build": "cd frontend && npm install && npm run build"
+    "build": "cd frontend && npm install --include=dev && npm run build"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
