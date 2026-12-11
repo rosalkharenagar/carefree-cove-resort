@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-resort-darkgreen px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-resort-deepgreen focus:outline-none focus:ring-2 focus:ring-resort-softgreen focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-resort-sand bg-white px-6 py-3 text-sm font-semibold text-resort-darkgreen transition-all duration-200 hover:bg-resort-beige focus:outline-none focus:ring-2 focus:ring-resort-sage focus:ring-offset-2;
+  }
+
+  .card-resort {
+    @apply rounded-2xl border border-resort-sand/70 bg-white shadow-card transition-all duration-300;
+  }
+
+  .input-resort {
+    @apply w-full rounded-xl border border-resort-sand bg-white px-4 py-2.5 text-sm text-resort-charcoal placeholder-resort-muted/70 transition focus:border-resort-softgreen focus:outline-none focus:ring-2 focus:ring-resort-softgreen/20;
+  }
+}
